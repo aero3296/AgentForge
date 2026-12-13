@@ -1,0 +1,14 @@
+.git
+.venv
+.uv-cache
+.mypy_cache
+.ruff_cache
+.pytest_cache
+__pycache__
+*.pyc
+.env
+.agentforge
+runs
+workspace
+tests
+docs
